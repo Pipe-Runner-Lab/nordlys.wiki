@@ -5,5 +5,5 @@
 
 ## Guides
 ### Husky Commitizen
-https://jamesandrewwright.com/articles/commitizen-eslint-prettier-husky/  
-https://dev.to/knowankit/setup-eslint-and-prettier-in-react-app-357b
+- https://jamesandrewwright.com/articles/commitizen-eslint-prettier-husky/  
+- https://dev.to/knowankit/setup-eslint-and-prettier-in-react-app-357b
