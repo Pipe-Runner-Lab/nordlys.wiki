@@ -4,4 +4,4 @@
 - https://stackoverflow.com/questions/41853580/three-js-export-a-texture-as-an-image | Image upload idea
 
 # Shadow profile Architecture
-![Uploading shadow_profile_arch.png…]()
+![shadow_profile_arch](https://user-images.githubusercontent.com/19551058/201563483-07dfef9a-ee0f-4fc6-ae64-b89e4d28fb77.png)
