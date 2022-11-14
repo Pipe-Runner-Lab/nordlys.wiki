@@ -1,1 +1,2 @@
 - https://stackoverflow.com/questions/71587025/cant-use-offscreencanvas-with-react-three-fiber | Offscreen canvas
+- https://discourse.threejs.org/t/exporting-single-object-to-image/6865/2 | Partial render of objects and extract to PNG
