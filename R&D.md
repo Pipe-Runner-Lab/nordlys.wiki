@@ -1,3 +1,4 @@
 - https://stackoverflow.com/questions/71587025/cant-use-offscreencanvas-with-react-three-fiber | Offscreen canvas
 - https://discourse.threejs.org/t/exporting-single-object-to-image/6865/2 | Partial render of objects and extract to PNG
 - https://forum.babylonjs.com/t/export-screenshot-of-a-single-mesh-but-only-where-not-occluded/16579 | Post processing ideas
+- https://stackoverflow.com/questions/41853580/three-js-export-a-texture-as-an-image | Image upload idea
